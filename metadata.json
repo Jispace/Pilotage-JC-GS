@@ -1,0 +1,6 @@
+{
+  "name": "JC-GS SARL — Pilotage financier",
+  "description": "Application de pilotage financier, simulation de trésorerie, scénarios, sensibilité, seuils de rentabilité et export bancaire pour JC-GS SARL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
